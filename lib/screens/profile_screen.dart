@@ -1,4 +1,3 @@
-import 'package:eva_icons_flutter/eva_icons_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
@@ -24,7 +23,7 @@ class ProfileScreen extends StatelessWidget {
                 MaterialPageRoute(builder: (context) => const EditProfileScreen()),
               );
             },
-            icon: const Icon(EvaIcons.edit2Outline),
+            icon: const Icon(Icons.edit_outlined),
           ),
         ],
       ),
@@ -41,13 +40,13 @@ class ProfileScreen extends StatelessWidget {
             children: [
               _buildSettingsTile(
                 context,
-                icon: EvaIcons.shieldOutline,
+                icon: Icons.shield_outlined,
                 title: 'Account Security',
                 onTap: () {},
               ),
               _buildSettingsTile(
                 context,
-                icon: EvaIcons.personOutline,
+                icon: Icons.person_outline,
                 title: 'Personal Information',
                 onTap: () {},
               ),
@@ -60,13 +59,13 @@ class ProfileScreen extends StatelessWidget {
             children: [
               _buildSettingsTile(
                 context,
-                icon: EvaIcons.bellOutline,
+                icon: Icons.notifications_outlined,
                 title: 'Notifications',
                 onTap: () {},
               ),
               // _buildSettingsTile(
               //   context,
-              //   icon: EvaIcons.moonOutline,
+              //   icon: Icons.dark_mode_outlined,
               //   title: 'Dark Mode',
               //   trailing: Switch(
               //     value: theme.brightness == Brightness.dark,
@@ -76,7 +75,7 @@ class ProfileScreen extends StatelessWidget {
               // ),
               _buildSettingsTile(
                 context,
-                icon: EvaIcons.globe2Outline,
+                icon: Icons.language,
                 title: 'Language',
                 trailing: Text(
                   'English',
@@ -95,7 +94,7 @@ class ProfileScreen extends StatelessWidget {
             children: [
               _buildSettingsTile(
                 context,
-                icon: EvaIcons.questionMarkCircleOutline,
+                icon: Icons.help_outline,
                 title: 'Help & Support',
                 onTap: () {},
               ),
@@ -107,7 +106,7 @@ class ProfileScreen extends StatelessWidget {
               Provider.of<AuthProvider>(context, listen: false).logout();
               Navigator.of(context).pushNamedAndRemoveUntil('/login', (route) => false);
             },
-            icon: Icon(EvaIcons.logOutOutline, color: theme.colorScheme.error),
+            icon: Icon(Icons.logout, color: theme.colorScheme.error),
             label: Text(
               'Sign Out',
               style: GoogleFonts.inter(
@@ -167,7 +166,7 @@ class ProfileScreen extends StatelessWidget {
         ),
         // const SizedBox(height: 16),
         // Chip(
-        //   avatar: Icon(EvaIcons.star, color: theme.colorScheme.primary),
+        //   avatar: Icon(Icons.star, color: theme.colorScheme.primary),
         //   label: Text(
         //     'Pro Plan Member',
         //     style: GoogleFonts.inter(
@@ -274,7 +273,7 @@ class ProfileScreen extends StatelessWidget {
       ),
       trailing: trailing ??
           Icon(
-            EvaIcons.arrowIosForwardOutline,
+            Icons.arrow_forward_ios,
             color: theme.colorScheme.onSurface,
           ),
       onTap: onTap,

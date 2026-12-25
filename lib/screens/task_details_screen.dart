@@ -1,4 +1,3 @@
-import 'package:eva_icons_flutter/eva_icons_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:task_flow/models/task.dart';
@@ -17,7 +16,7 @@ class TaskDetailsScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         leading: IconButton(
-          icon: const Icon(EvaIcons.arrowIosBackOutline),
+          icon: const Icon(Icons.arrow_back_ios_new),
           onPressed: () => Navigator.of(context).pop(),
         ),
         title: Text(
@@ -27,7 +26,7 @@ class TaskDetailsScreen extends StatelessWidget {
         actions: [
           IconButton(
             onPressed: () {},
-            icon: const Icon(EvaIcons.moreHorizontalOutline),
+            icon: const Icon(Icons.more_horiz),
           ),
         ],
       ),
@@ -87,21 +86,21 @@ class TaskDetailsScreen extends StatelessWidget {
             const SizedBox(height: 24),
             _buildDetailRow(
               context,
-              icon: EvaIcons.hashOutline,
+              icon: Icons.tag,
               title: 'Task ID',
               value: '#TF-${task.id}',
             ),
             const SizedBox(height: 20),
             _buildDetailRow(
               context,
-              icon: EvaIcons.calendarOutline,
+              icon: Icons.calendar_today_outlined,
               title: 'Created Date',
               value: 'Oct 24, 2023', // Placeholder
             ),
             const SizedBox(height: 20),
             _buildDetailRow(
               context,
-              icon: EvaIcons.personOutline,
+              icon: Icons.person_outline,
               title: 'Assigned User',
               valueWidget: Row(
                 children: [
@@ -128,7 +127,7 @@ class TaskDetailsScreen extends StatelessWidget {
                   ),
                 );
               },
-              icon: Icon(EvaIcons.edit2Outline,
+              icon: Icon(Icons.edit_outlined,
                   color: theme.colorScheme.onSurface),
               label: Text(
                 'Edit Task',
@@ -209,13 +208,13 @@ class TaskDetailsScreen extends StatelessWidget {
   IconData _getStatusIcon(String status) {
     switch (status) {
       case 'pending':
-        return EvaIcons.clockOutline;
+        return Icons.access_time;
       case 'in_progress':
-        return EvaIcons.syncOutline;
+        return Icons.sync;
       case 'completed':
-        return EvaIcons.checkmarkCircle2Outline;
+        return Icons.check_circle_outline;
       default:
-        return EvaIcons.questionMarkCircleOutline;
+        return Icons.help_outline;
     }
   }
 }

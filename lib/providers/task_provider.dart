@@ -6,6 +6,7 @@ class TaskProvider with ChangeNotifier {
   List<Task> _tasks = [];
   bool _isLoading = false;
   String? _error;
+  int _nextId = 1;
 
   List<Task> get tasks => _tasks;
   bool get isLoading => _isLoading;
@@ -183,8 +184,17 @@ class TaskProvider with ChangeNotifier {
     notifyListeners();
   }
 
+  /// Never returns an ID twice, even after the newest task is deleted.
+  int _takeNextId() {
+    for (final task in _tasks) {
+      final id = task.id;
+      if (id != null && id >= _nextId) _nextId = id + 1;
+    }
+    return _nextId++;
+  }
+
   Future<void> createTask(Task task) async {
-    _tasks.insert(0, task);
+    _tasks.insert(0, task.id == null ? task.withId(_takeNextId()) : task);
     notifyListeners();
   }
 

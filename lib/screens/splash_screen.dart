@@ -1,4 +1,3 @@
-import 'package:eva_icons_flutter/eva_icons_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
@@ -50,7 +49,7 @@ class _SplashScreenState extends State<SplashScreen> {
             FadeIn(
               duration: const Duration(seconds: 2),
               child: Icon(
-                EvaIcons.checkmarkSquare2Outline,
+                Icons.check_box_outlined,
                 size: 50,
                 color: theme.colorScheme.primary,
               ),

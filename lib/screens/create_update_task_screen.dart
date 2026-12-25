@@ -1,4 +1,3 @@
-import 'package:eva_icons_flutter/eva_icons_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
@@ -52,7 +51,7 @@ class _CreateUpdateTaskScreenState extends State<CreateUpdateTaskScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: IconButton(
-          icon: const Icon(EvaIcons.arrowIosBackOutline),
+          icon: const Icon(Icons.arrow_back_ios_new),
           onPressed: () => Navigator.of(context).pop(),
         ),
         title: Text(
@@ -117,7 +116,7 @@ class _CreateUpdateTaskScreenState extends State<CreateUpdateTaskScreen> {
               const SizedBox(height: 20),
               _buildConfigurationTile(
                 context,
-                icon: EvaIcons.checkmarkCircle2Outline,
+                icon: Icons.check_circle_outline,
                 title: 'Mark as Completed',
                 subtitle: 'Start task as finished',
                 trailing: Switch(
@@ -133,36 +132,36 @@ class _CreateUpdateTaskScreenState extends State<CreateUpdateTaskScreen> {
               const SizedBox(height: 16),
               _buildConfigurationTile(
                 context,
-                icon: EvaIcons.calendarOutline,
+                icon: Icons.calendar_today_outlined,
                 title: 'Date',
                 subtitle: '${_scheduledDate.toLocal()}'.split(' ')[0],
                 onTap: _selectDate,
                 trailing: Icon(
-                  EvaIcons.arrowIosForwardOutline,
+                  Icons.arrow_forward_ios,
                   color: theme.colorScheme.onSurface,
                 ),
               ),
               const SizedBox(height: 16),
               _buildConfigurationTile(
                 context,
-                icon: EvaIcons.clockOutline,
+                icon: Icons.access_time,
                 title: 'Start Time',
                 subtitle: _startTime?.format(context) ?? 'Not set',
                 onTap: () => _selectTime(isStart: true),
                 trailing: Icon(
-                  EvaIcons.arrowIosForwardOutline,
+                  Icons.arrow_forward_ios,
                   color: theme.colorScheme.onSurface,
                 ),
               ),
               const SizedBox(height: 16),
               _buildConfigurationTile(
                 context,
-                icon: EvaIcons.clockOutline,
+                icon: Icons.access_time,
                 title: 'End Time',
                 subtitle: _endTime?.format(context) ?? 'Not set',
                 onTap: () => _selectTime(isStart: false),
                 trailing: Icon(
-                  EvaIcons.arrowIosForwardOutline,
+                  Icons.arrow_forward_ios,
                   color: theme.colorScheme.onSurface,
                 ),
               ),
