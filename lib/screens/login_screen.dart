@@ -1,7 +1,5 @@
-import 'package:eva_icons_flutter/eva_icons_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:ionicons/ionicons.dart';
 import 'package:provider/provider.dart';
 import 'package:task_flow/providers/auth_provider.dart';
 import 'package:task_flow/routes/app_page_route.dart';
@@ -35,7 +33,7 @@ class _LoginScreenState extends State<LoginScreen> {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Icon(
-                  EvaIcons.checkmarkSquare2Outline,
+                  Icons.check_box_outlined,
                   size: 60,
                   color: theme.colorScheme.primary,
                 ),
@@ -134,8 +132,8 @@ class _LoginScreenState extends State<LoginScreen> {
                     suffixIcon: IconButton(
                       icon: Icon(
                         _obscureText
-                            ? EvaIcons.eyeOffOutline
-                            : EvaIcons.eyeOutline,
+                            ? Icons.visibility_off_outlined
+                            : Icons.visibility_outlined,
                         color: theme.colorScheme.onSurface.withValues(alpha: 0.6),
                       ),
                       onPressed: () {
@@ -230,7 +228,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               ),
                               const SizedBox(width: 10),
                               Icon(
-                                EvaIcons.arrowForward,
+                                Icons.arrow_forward,
                                 color: Colors.white,
                               ),
                             ],

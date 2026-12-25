@@ -1,4 +1,3 @@
-import 'package:eva_icons_flutter/eva_icons_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
@@ -29,7 +28,7 @@ class _AllTasksScreenState extends State<AllTasksScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: IconButton(
-          icon: const Icon(EvaIcons.arrowIosBackOutline),
+          icon: const Icon(Icons.arrow_back_ios_new),
           onPressed: () => Navigator.of(context).pop(),
         ),
         title: Text(
@@ -43,7 +42,7 @@ class _AllTasksScreenState extends State<AllTasksScreen> {
               navProvider.setIndex(1);
               Navigator.of(context).pop();
             },
-            icon: const Icon(EvaIcons.calendarOutline),
+            icon: const Icon(Icons.calendar_today_outlined),
           ),
           IconButton(
             onPressed: () {
@@ -51,7 +50,7 @@ class _AllTasksScreenState extends State<AllTasksScreen> {
               navProvider.setIndex(3);
               Navigator.of(context).pop();
             },
-            icon: const Icon(EvaIcons.personOutline),
+            icon: const Icon(Icons.person_outline),
           ),
         ],
       ),
@@ -63,7 +62,7 @@ class _AllTasksScreenState extends State<AllTasksScreen> {
             onChanged: (_) => setState(() {}),
             decoration: InputDecoration(
               hintText: 'Search tasks, projects...',
-              prefixIcon: const Icon(EvaIcons.searchOutline),
+              prefixIcon: const Icon(Icons.search),
               filled: true,
               fillColor: theme.colorScheme.surface,
               border: OutlineInputBorder(

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:ionicons/ionicons.dart';
 import 'package:provider/provider.dart';
 import 'package:task_flow/providers/team_provider.dart';
 import 'package:task_flow/widgets/team_card.dart';
@@ -95,7 +94,7 @@ class TeamsScreen extends StatelessWidget {
               SizedBox(
                 width: double.infinity,
                 child: ElevatedButton.icon(
-                  icon: Icon(Ionicons.add_circle_outline, color: Colors.white,),
+                  icon: Icon(Icons.add_circle_outline, color: Colors.white,),
                   onPressed: () {},
                   style: ElevatedButton.styleFrom(
                     backgroundColor: theme.colorScheme.primary,

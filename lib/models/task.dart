@@ -34,6 +34,24 @@ class Task {
     this.updatedAt,
   });
 
+  Task withId(int id) {
+    return Task(
+      id: id,
+      userId: userId,
+      title: title,
+      description: description,
+      project: project,
+      status: status,
+      scheduledDate: scheduledDate,
+      startTime: startTime,
+      endTime: endTime,
+      teamId: teamId,
+      priority: priority,
+      createdAt: createdAt,
+      updatedAt: updatedAt,
+    );
+  }
+
   factory Task.fromJson(Map<String, dynamic> json) {
     return Task(
       id: json['id'],

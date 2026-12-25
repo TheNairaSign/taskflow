@@ -1,4 +1,3 @@
-import 'package:eva_icons_flutter/eva_icons_flutter.dart';
 import 'package:flutter/material.dart';
 
 class BottomNavBar extends StatelessWidget {
@@ -25,23 +24,23 @@ class BottomNavBar extends StatelessWidget {
       showUnselectedLabels: false,
       items: const [
         BottomNavigationBarItem(
-          icon: Icon(EvaIcons.homeOutline),
-          activeIcon: Icon(EvaIcons.home),
+          icon: Icon(Icons.home_outlined),
+          activeIcon: Icon(Icons.home),
           label: 'Tasks',
         ),
         BottomNavigationBarItem(
-          icon: Icon(EvaIcons.calendarOutline),
-          activeIcon: Icon(EvaIcons.calendar),
+          icon: Icon(Icons.calendar_today_outlined),
+          activeIcon: Icon(Icons.calendar_today),
           label: 'Schedule',
         ),
         BottomNavigationBarItem(
-          icon: Icon(EvaIcons.peopleOutline),
-          activeIcon: Icon(EvaIcons.people),
+          icon: Icon(Icons.people_outline),
+          activeIcon: Icon(Icons.people),
           label: 'Team',
         ),
         BottomNavigationBarItem(
-          icon: Icon(EvaIcons.settingsOutline),
-          activeIcon: Icon(EvaIcons.settings),
+          icon: Icon(Icons.settings_outlined),
+          activeIcon: Icon(Icons.settings),
           label: 'Settings',
         ),
       ],

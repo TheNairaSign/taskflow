@@ -1,4 +1,3 @@
-import 'package:eva_icons_flutter/eva_icons_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
@@ -65,7 +64,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                 turns: _fabTurns,
                 duration: const Duration(milliseconds: 1000),
                 child: const Icon(
-                  EvaIcons.plus,
+                  Icons.add,
                   color: Colors.white,
                 ),
               ),
@@ -116,7 +115,7 @@ class DashboardContent extends StatelessWidget {
               const Spacer(),
               IconButton(
                 onPressed: () {},
-                icon: const Icon(EvaIcons.bellOutline),
+                icon: const Icon(Icons.notifications_outlined),
               ),
             ],
           ),

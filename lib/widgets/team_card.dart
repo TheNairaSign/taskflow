@@ -1,4 +1,3 @@
-import 'package:eva_icons_flutter/eva_icons_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:task_flow/models/team.dart';
@@ -46,7 +45,7 @@ class TeamCard extends StatelessWidget {
                 ),
                 const Spacer(),
                 IconButton(
-                  icon: const Icon(EvaIcons.arrowIosForwardOutline, color: Colors.grey,),
+                  icon: const Icon(Icons.arrow_forward_ios, color: Colors.grey,),
                   onPressed: () {},
               ),
               ],
